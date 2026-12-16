@@ -1,1 +1,0 @@
-mongodb://<db_username>:5Ga494kGBMku8EPz@ac-moioh2y-shard-00-00.p6wnsk0.mongodb.net:27017,ac-moioh2y-shard-00-01.p6wnsk0.mongodb.net:27017,ac-moioh2y-shard-00-02.p6wnsk0.mongodb.net:27017/?ssl=true&replicaSet=atlas-7cqgue-shard-0&authSource=admin
